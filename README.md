@@ -2,8 +2,13 @@
 
 ![Python](https://img.shields.io/badge/python-3.8+-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
+[![Stars](https://img.shields.io/github/stars/Lullice-THU/autoscr?style=social)](https://github.com/Lullice-THU/autoscr/stargazers)
 
 一个实用的自动化任务脚本集合，帮助你自动化日常重复工作。
+
+## ⭐ 如果对你有帮助
+
+请给我们点个 Star ⭐
 
 ## 脚本列表
 
